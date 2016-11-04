@@ -96,6 +96,17 @@ How to use it:
 
 ![](https://github.com/Matchima/jQueryFormular/blob/master/13.png)
 
+* หน้าจอแสดงผลลัพธ์
+
+![](https://github.com/Matchima/jQueryFormular/blob/master/14.png)
+
+* ตัวอย่าง Code
+
+![](https://github.com/Matchima/jQueryFormular/blob/master/15.png)
+
+
+
+
 
 
 
