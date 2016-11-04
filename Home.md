@@ -17,6 +17,7 @@ jQuery Formular
 ## ### 1. jQuery Plugin For Calculation Form or Calculation Table - Calx
 
 * ตัวอย่างการใช้งานเบื้องต้น
+
 Calx is an easy-to-use yet powerful jQuery plugin that allows you to create a calculation form or calculation table for your E-commerce website or sale page. It’s parse provided formula and do calculation based on it, scan the form change and update the result automatically, format plain number into currency format, ordinal number, etc.
 
 jQuery Calx was designed to allow user to easily configure their calculation form or calculation table, you may define as simple as ($A+$B) formula to the complex one such as PMT formula ($I*$P*((1 + $I)^$N)) / (1 - ((1 + $I)^$N)).
