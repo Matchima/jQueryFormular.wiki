@@ -78,6 +78,24 @@ Dynaprice is a jQuery plugin that performs a simple inline calculation with live
 
 ![](https://github.com/Matchima/jQueryFormular/blob/master/12.png)
 
+Link Download Plugin : [Download](http://www.jqueryscript.net/form/jQuery-Plugin-For-Inline-Calculation-For-Input-Filed-Dynaprice.html)
+
+LinkDemo :  [Demo](http://www.jqueryscript.net/demo/jQuery-Plugin-For-Inline-Calculation-For-Input-Filed-Dynaprice/)
+
+## ### 3. jQuery Plugin To Create Formula-based Calculation Inputs - Formula
+
+* ตัวอย่างการใช้งานเบื้องต้น
+
+Formula is a very small jQuery plugin used to create calculation form inputs that will automatically update based on the custom math formula. A little similar to the Spreadsheet calculator.
+
+See also:
+1 .jQuery Plugin For Calculation Form or Calculation Table - Calx
+2 .jQuery Plugin For Inline Calculation For Input Filed - Dynaprice
+
+How to use it:
+
+![](https://github.com/Matchima/jQueryFormular/blob/master/13.png)
+
 
 
 
