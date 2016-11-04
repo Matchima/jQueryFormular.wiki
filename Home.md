@@ -106,6 +106,9 @@ How to use it:
 ![](https://github.com/Matchima/jQueryFormular/blob/master/15.png)
 
 
+Link Download Plugin : [Download](http://www.jqueryscript.net/form/jQuery-Plugin-To-Create-Formula-based-Calculation-Inputs-Formula.html)
+
+LinkDemo :  [Demo](http://www.jqueryscript.net/demo/jQuery-Plugin-To-Create-Formula-based-Calculation-Inputs-Formula/)
 
 
 
