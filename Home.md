@@ -34,7 +34,7 @@ jQuery Calx was designed to allow user to easily configure their calculation for
 
 2. Create a calculation form. Using data-* attributes to define the number format and formlula
 
-`<form id="calx">`
+`<form id="calx">`</br>
 `<table>`
 `<tbody>`
 `<tr>`
