@@ -28,8 +28,8 @@ jQuery Calx was designed to allow user to easily configure their calculation for
 
 1. Include jQuery javascript library and jQuery Calx plugin on the page
 
-`<script src="http://code.jquery.com/jquery-latest.min.js"></script>
-<script type="text/javascript" src="jquery-calx-1.1.8.min.js"></script>`
+`<script src="http://code.jquery.com/jquery-latest.min.js"></script>`
+`<script type="text/javascript" src="jquery-calx-1.1.8.min.js"></script>`
 
 2. Create a calculation form. Using data-* attributes to define the number format and formlula
 
