@@ -34,12 +34,12 @@ jQuery Calx was designed to allow user to easily configure their calculation for
 
 2. Create a calculation form. Using data-* attributes to define the number format and formlula
 
-<form id="calx">
-<table>
-<tbody>
-<tr>
-<td>Processor :</td>
-<td><select name="proc" id="proc">
+`<form id="calx">`
+`<table>`
+`<tbody>`
+`<tr>`
+`<td>Processor :</td>`
+`<td><select name="proc" id="proc">`
 <option value="15">1 Core</option>
 <option value="22">2 Core</option>
 <option value="30">4 Core</option>
@@ -81,7 +81,7 @@ Month(s)</td>
 </tbody>
 </table>
 </form>
-***
+
 
 
 3. Just call the plugin and you're done
