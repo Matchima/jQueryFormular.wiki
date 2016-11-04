@@ -34,12 +34,12 @@ jQuery Calx was designed to allow user to easily configure their calculation for
 
 2. Create a calculation form. Using data-* attributes to define the number format and formlula
 
-![](https://github.com/Matchima/jQueryFormular/blob/master/4.jpg)
+![](https://github.com/Matchima/jQueryFormular/blob/master/4.png)
 
 
 3. Just call the plugin and you're done
 
-![](https://github.com/Matchima/jQueryFormular/blob/master/5.jpg)
+![](https://github.com/Matchima/jQueryFormular/blob/master/5.png)
 
 
 
