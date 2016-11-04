@@ -22,6 +22,7 @@ Calx is an easy-to-use yet powerful jQuery plugin that allows you to create a ca
 jQuery Calx was designed to allow user to easily configure their calculation form or calculation table, you may define as simple as ($A+$B) formula to the complex one such as PMT formula ($I*$P*((1 + $I)^$N)) / (1 - ((1 + $I)^$N)).
 
 * หน้าจอแสดงผลลัพธ์
+
 ![](https://github.com/Matchima/jQueryFormular/blob/master/3.png)
 
 * ตัวอย่าง Code
