@@ -34,7 +34,7 @@ jQuery Calx was designed to allow user to easily configure their calculation for
 
 2. Create a calculation form. Using data-* attributes to define the number format and formlula
 
-`<form id="calx">
+<form id="calx">
 <table>
 <tbody>
 <tr>
@@ -80,7 +80,9 @@ Month(s)</td>
 </tr>
 </tbody>
 </table>
-</form>`
+</form>
+***
+
 
 3. Just call the plugin and you're done
 
